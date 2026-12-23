@@ -1,4 +1,4 @@
-import {getStockData} from '/fakeStockAPI.js';
+import {getStockData} from './fakeStockAPI.js';
 
 setInterval(() => {
   const stockData = getStockData();
